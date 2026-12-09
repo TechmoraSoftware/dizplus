@@ -1,0 +1,2 @@
+# dizplus
+Diz+ gizlilik politikası
